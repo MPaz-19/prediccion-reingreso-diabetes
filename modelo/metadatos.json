@@ -1,0 +1,240 @@
+{
+ "version_modelo": "1.0.0",
+ "fecha_entrenamiento": "2026-11-30 20:18 UTC",
+ "modelo": "Ensamble de 5 redes MLP (variante V2, semillas 0 a 4)",
+ "hiperparametros": {
+  "hidden_layer_sizes": "(64,)",
+  "activation": "relu",
+  "alpha": "1e-05",
+  "learning_rate_init": "0.001",
+  "batch_size": "512"
+ },
+ "datos": {
+  "archivo": "diabetic_data.csv",
+  "sha256": "da21942c25a10a51a8842907ab01a8530b06232616b17d317441d592a20c4359",
+  "altas_incluidas": 99320,
+  "entrenamiento": 69742,
+  "validacion": 14797,
+  "prueba": 14781,
+  "tasa_reingreso_train": 0.1144
+ },
+ "umbral": 0.1757,
+ "capacidad": 0.15,
+ "validacion": {
+  "auc_pr": 0.2065,
+  "auc_roc": 0.6711,
+  "recall": 0.2888,
+  "precision": 0.218,
+  "marcados": 0.15,
+  "tp": 484,
+  "fp": 1736,
+  "fn": 1192,
+  "tn": 11385
+ },
+ "prueba": {
+  "auc_pr": 0.2026,
+  "auc_roc": 0.655,
+  "recall": 0.293,
+  "precision": 0.2143,
+  "marcados": 0.1528,
+  "tp": 484,
+  "fp": 1775,
+  "fn": 1168,
+  "tn": 11354
+ },
+ "ic95_auc_pr_prueba": [
+  0.1877,
+  0.2205
+ ],
+ "linea_base_auc_pr": 0.1118,
+ "curva_capacidad": [
+  {
+   "fraccion": 0.05,
+   "recall": 0.132,
+   "precision": 0.2946,
+   "reingresos_cubiertos": 218,
+   "pacientes": 740
+  },
+  {
+   "fraccion": 0.1,
+   "recall": 0.2149,
+   "precision": 0.24,
+   "reingresos_cubiertos": 355,
+   "pacientes": 1479
+  },
+  {
+   "fraccion": 0.15,
+   "recall": 0.29,
+   "precision": 0.216,
+   "reingresos_cubiertos": 479,
+   "pacientes": 2218
+  },
+  {
+   "fraccion": 0.2,
+   "recall": 0.3638,
+   "precision": 0.2032,
+   "reingresos_cubiertos": 601,
+   "pacientes": 2957
+  },
+  {
+   "fraccion": 0.25,
+   "recall": 0.434,
+   "precision": 0.194,
+   "reingresos_cubiertos": 717,
+   "pacientes": 3696
+  },
+  {
+   "fraccion": 0.3,
+   "recall": 0.5006,
+   "precision": 0.1865,
+   "reingresos_cubiertos": 827,
+   "pacientes": 4435
+  },
+  {
+   "fraccion": 0.4,
+   "recall": 0.5914,
+   "precision": 0.1652,
+   "reingresos_cubiertos": 977,
+   "pacientes": 5913
+  },
+  {
+   "fraccion": 0.5,
+   "recall": 0.687,
+   "precision": 0.1536,
+   "reingresos_cubiertos": 1135,
+   "pacientes": 7391
+  }
+ ],
+ "calibracion": [
+  {
+   "decil": 1,
+   "predicho": 0.0398,
+   "observado": 0.0385
+  },
+  {
+   "decil": 2,
+   "predicho": 0.0558,
+   "observado": 0.0609
+  },
+  {
+   "decil": 3,
+   "predicho": 0.0673,
+   "observado": 0.0778
+  },
+  {
+   "decil": 4,
+   "predicho": 0.0789,
+   "observado": 0.0751
+  },
+  {
+   "decil": 5,
+   "predicho": 0.0922,
+   "observado": 0.0974
+  },
+  {
+   "decil": 6,
+   "predicho": 0.1083,
+   "observado": 0.1069
+  },
+  {
+   "decil": 7,
+   "predicho": 0.1269,
+   "observado": 0.1022
+  },
+  {
+   "decil": 8,
+   "predicho": 0.1488,
+   "observado": 0.1522
+  },
+  {
+   "decil": 9,
+   "predicho": 0.1776,
+   "observado": 0.1664
+  },
+  {
+   "decil": 10,
+   "predicho": 0.261,
+   "observado": 0.2402
+  }
+ ],
+ "equidad": [
+  {
+   "atributo": "race",
+   "grupo": "Caucasian",
+   "n": 11056,
+   "reingresos": 1279,
+   "recall": 0.2955,
+   "precision": 0.2203,
+   "marcados": 0.1552
+  },
+  {
+   "atributo": "race",
+   "grupo": "AfricanAmerican",
+   "n": 2778,
+   "reingresos": 287,
+   "recall": 0.2962,
+   "precision": 0.1914,
+   "marcados": 0.1598
+  },
+  {
+   "atributo": "race",
+   "grupo": "?",
+   "n": 347,
+   "reingresos": 25,
+   "recall": 0.12,
+   "precision": 0.2143,
+   "marcados": 0.0403
+  },
+  {
+   "atributo": "race",
+   "grupo": "Other",
+   "n": 219,
+   "reingresos": 17,
+   "recall": 0.2941,
+   "precision": 0.2,
+   "marcados": 0.1142
+  },
+  {
+   "atributo": "race",
+   "grupo": "Hispanic",
+   "n": 302,
+   "reingresos": 35,
+   "recall": 0.2857,
+   "precision": 0.2128,
+   "marcados": 0.1556
+  },
+  {
+   "atributo": "race",
+   "grupo": "Asian",
+   "n": 79,
+   "reingresos": 9,
+   "recall": 0.3333,
+   "precision": 0.2308,
+   "marcados": 0.1646
+  },
+  {
+   "atributo": "gender",
+   "grupo": "Female",
+   "n": 7918,
+   "reingresos": 903,
+   "recall": 0.2879,
+   "precision": 0.2265,
+   "marcados": 0.145
+  },
+  {
+   "atributo": "gender",
+   "grupo": "Male",
+   "n": 6863,
+   "reingresos": 749,
+   "recall": 0.2991,
+   "precision": 0.2016,
+   "marcados": 0.1619
+  }
+ ],
+ "entorno": {
+  "python": "3.13.18",
+  "scikit-learn": "1.9.1",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ }
+}
