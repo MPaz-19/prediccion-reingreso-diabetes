@@ -42,6 +42,7 @@ modelo/                      modelo entrenado, metadatos y referencia para el mo
 datos/                       altas de ejemplo y lote de prueba en el formato original de UCI
 scripts/entrenar_modelo.py   reentrena el modelo desde diabetic_data.csv
 docs/                        plan de monitoreo y mantenimiento (Word) 
+notebooks/                   todos los notebooks entregados desde la fase 2 a la 5
 ```
 
 ## Ejecutar en local
