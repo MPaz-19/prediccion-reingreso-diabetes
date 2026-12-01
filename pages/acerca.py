@@ -39,7 +39,7 @@ st.markdown("""
 
 st.markdown('##### Créditos')
 st.markdown(f"""
-Proyecto del curso de Redes Neuronales Artificiales · Ingeniería de Sistemas ·
+Proyecto del curso de Inteligencia de datos · Ingeniería de Sistemas ·
 Universidad del Cauca.
 
 Modelo versión {md['version_modelo']}, entrenado con scikit-learn {md['entorno']['scikit-learn']}.

@@ -5,7 +5,7 @@ diabético vuelva a hospitalizarse en menos de 30 días, y marca para seguimient
 15 % de las altas con mayor riesgo.
 
 
-**Aplicación en línea:** 
+**Aplicación en línea:** https://prediccion-reingreso-diabetes.streamlit.app/prediccion
 
 ## Resultados del modelo desplegado
 

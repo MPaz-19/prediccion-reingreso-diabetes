@@ -18,7 +18,7 @@ paginas = [
 
 with st.sidebar:
     st.markdown('**Predicción de reingreso a 30 días**')
-    st.caption('Pacientes diabéticos · Proyecto de Redes Neuronales · '
+    st.caption('Pacientes diabéticos · Proyecto de Inteliencia de Datos · '
                'Universidad del Cauca')
 
 st.navigation(paginas).run()
